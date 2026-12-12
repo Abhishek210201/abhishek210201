@@ -14,29 +14,29 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
-- 🔭 Currently building **AI-powered web applications** and **MERN stack** projects
-- 🌱 Currently learning: **Advanced React.js**, **Node.js**, **Express.js**, **MongoDB**, **AI integration**
-- 🤝 Open to collaborating on **Full Stack Web Development** and **open-source** projects
-- 💡 Looking to level up in: **Advanced React.js**, **backend development**, **AI integration**
-- 💬 Ask me about: **JavaScript, React.js, Node.js, MongoDB, REST APIs**
-- ⚡ Fun fact: I love turning ideas into real-world web applications!
+-  Currently building **AI-powered web applications** and **MERN stack** projects
+-  Currently learning: **Advanced React.js**, **Node.js**, **Express.js**, **MongoDB**, **AI integration**
+-  Open to collaborating on **Full Stack Web Development** and **open-source** projects
+-  Looking to level up in: **Advanced React.js**, **backend development**, **AI integration**
+-  Ask me about: **JavaScript, React.js, Node.js, MongoDB, REST APIs**
+-  Fun fact: I love turning ideas into real-world web applications!
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 | Project | Description | Live |
 |---|---|---|
-| 🎒 **Campus Lost & Found** | Web app to report and find lost items on campus | [![Live](https://img.shields.io/badge/View-Live-brightgreen?style=flat-square)](https://campus-lost-found-frontend-khaki.vercel.app/) |
-| 📥 **InstaFetch** | Fetch and manage Instagram content through a clean interface | [![Live](https://img.shields.io/badge/View-Live-brightgreen?style=flat-square)](https://insta-fetch-nine.vercel.app/) |
-| 🔄 **DeviceSync Pro** | Sync and manage devices from a single dashboard | [![Live](https://img.shields.io/badge/View-Live-brightgreen?style=flat-square)](https://device-sync-pro.vercel.app/) |
+|  **Campus Lost & Found** | Web app to report and find lost items on campus | [![Live](https://img.shields.io/badge/View-Live-brightgreen?style=flat-square)](https://campus-lost-found-frontend-khaki.vercel.app/) |
+|  **InstaFetch** | Fetch and manage Instagram content through a clean interface | [![Live](https://img.shields.io/badge/View-Live-brightgreen?style=flat-square)](https://insta-fetch-nine.vercel.app/) |
+|  **DeviceSync Pro** | Sync and manage devices from a single dashboard | [![Live](https://img.shields.io/badge/View-Live-brightgreen?style=flat-square)](https://device-sync-pro.vercel.app/) |
  
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,socketio,python,java,git,github,vercel" />
@@ -50,7 +50,7 @@
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.shion.dev/api?username=abhishek210201&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
