@@ -32,8 +32,7 @@
 | 🎒 **Campus Lost & Found** | Web app to report and find lost items on campus | [![Live](https://img.shields.io/badge/View-Live-brightgreen?style=flat-square)](https://campus-lost-found-frontend-khaki.vercel.app/) |
 | 📥 **InstaFetch** | Fetch and manage Instagram content through a clean interface | [![Live](https://img.shields.io/badge/View-Live-brightgreen?style=flat-square)](https://insta-fetch-nine.vercel.app/) |
 | 🔄 **DeviceSync Pro** | Sync and manage devices from a single dashboard | [![Live](https://img.shields.io/badge/View-Live-brightgreen?style=flat-square)](https://device-sync-pro.vercel.app/) |
-| 📂 **Share Files** | Upload and share files with a simple link-based flow | [![Live](https://img.shields.io/badge/View-Live-brightgreen?style=flat-square)](https://share-files-1.onrender.com/) |
-| 🌐 **Web Development Portfolio** | Frontend projects and experiments | [![Live](https://img.shields.io/badge/View-Live-brightgreen?style=flat-square)](https://abhishek210201.github.io/Web-Development-frontend/) |
+ 
 
 ---
 
