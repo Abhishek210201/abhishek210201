@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi,+I'm+Abhishek+👋;MERN+Stack+Developer;Building+AI-Powered+Web+Apps;Turning+ideas+into+real-world+products" alt="Typing SVG" />
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi,+I'm+Abhishek;MERN+Stack+Developer;Building+AI-Powered+Web+Apps;Turning+ideas+into+real-world+products" alt="Typing SVG" />
+</div>
 
 <p>
   <img src="https://img.shields.io/badge/Full%20Stack-MERN-00d8ff?style=for-the-badge" />
